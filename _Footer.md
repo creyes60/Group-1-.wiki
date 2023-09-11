@@ -1,5 +1,1 @@
-Core Values
-
-Motivation
-
-Summary
+#
