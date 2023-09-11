@@ -1,15 +1,5 @@
-http://borg.csueastbay.edu/~grewe/CS230/Projects/Proj_Company.html
+Core Values
 
-Company Name
+Motivation
 
-Long-Term Vision Statement
-
-External opportunities that exist
-
-Teams
-
-Strategy
-
-Slogan
-
-ssdd
+Summary
