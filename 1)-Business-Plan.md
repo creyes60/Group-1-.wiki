@@ -1,8 +1,7 @@
 
-***
 #Company Name
 
- ###This is a test /................
+This is a test /................
 
 
 #Long-Term Vision Statement
@@ -16,10 +15,4 @@
 
 
 #Slogan 
-***
 
-***
-
-***
-
-***
