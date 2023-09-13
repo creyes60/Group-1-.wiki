@@ -1,2 +1,2 @@
-W
-TEst 12
+# Company Name
+# Long-Term Vision Statement
