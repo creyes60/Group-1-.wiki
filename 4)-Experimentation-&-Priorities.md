@@ -1,3 +1,3 @@
-#Experimentation (to test OKRs of Strategy)
+Experimentation (to test OKRs of Strategy)
 
-#Priorities
+Priorities
