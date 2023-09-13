@@ -1,14 +1,14 @@
-# Company Name
+#Company Name
 
 This is a test /................
 
 
-# Long-Term Vision Statement
+#Long-Term Vision Statement
 This is a test
 
-# External opportunities that exist
+#External opportunities that exist
 
-# Teams 
+#Teams 
 
 
-# Slogan 
+#Slogan 
