@@ -1,18 +1,15 @@
-
-#Company Name
-
-This is a test /................
+Company Name
 
 
-#Long-Term Vision Statement
 
-  This is a test
-
-#External opportunities that exist
+Long-Term Vision Statement
 
 
-#Teams 
+External opportunities that exist
 
 
-#Slogan 
+Teams 
+
+
+Slogan 
 
