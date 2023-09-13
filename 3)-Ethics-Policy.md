@@ -1,3 +1,3 @@
-#Core Values 
+Core Values 
 
-#Board
+Board
