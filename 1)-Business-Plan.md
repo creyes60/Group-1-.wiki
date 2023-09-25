@@ -1,15 +1,23 @@
-Company Name
+# Company Name
 
+GoRobot
 
-
-Long-Term Vision Statement
+# Long-Term Vision Statement
 
 
 External opportunities that exist
 
 
-Teams 
+# Team:
+ 
+ Christian Reyes
+
+Carolina Barbecho 
 
 
-Slogan 
+Roy Alkhoury
+
+Flora Luo 
+
+# Slogan 
 
