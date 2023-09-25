@@ -18,6 +18,7 @@ Drivers(Traditional delivery): Analyzed the cost of traditional delivery and del
 
 Eco-friendly: Offer our services as emissions-free and energy-efficient delivery solutions.  
 
+
 It is essential for our company to continuously monitor and adapt to these external opportunities as the market evolves and new trends emerge. 
 
 # Team:
