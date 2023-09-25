@@ -8,9 +8,9 @@ It is to pioneer a future where delivery robots seamlessly integrate into everyd
 
 
 # External opportunities that exist
-### Customization: The offer of customization robot solutions for different companies creates unique business opportunities.  
-## Partnerships: Collaborating with retailers, pharmacies, and restaurants can open doors to larger markets.
-## Competitive Landscape: Studying competitors and identifying gaps in their services will help us to position effectively in the market. 
+Customization: The offer of customization robot solutions for different companies creates unique business opportunities.  
+Partnerships: Collaborating with retailers, pharmacies, and restaurants can open doors to larger markets.
+Competitive Landscape: Studying competitors and identifying gaps in their services will help us to position effectively in the market. 
 
 
 It is essential for our company to continuously monitor and adapt to these external opportunities as the market evolves and new trends emerge. 
