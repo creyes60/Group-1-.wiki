@@ -1,0 +1,1 @@
+Our core ethics values lie in with upholding integrity, responsibility, honesty, and unity. We formed an environment where we believe employee any employee can prosper, regardless of differences in background. We shall comply with common and keep up with developing laws as the space of AI expands.
