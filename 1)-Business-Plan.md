@@ -44,4 +44,7 @@ Flora Luo
 
 
 # Slogan 
+
+Faster, stronger, smarter delivery!
 Life is easier with DeliveryRobo
+The future is now DeliveryRobo is here!
