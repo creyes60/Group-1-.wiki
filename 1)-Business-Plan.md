@@ -29,15 +29,11 @@ Christian Reyes: Christian is a student at California State University East Bay 
 
 
 
-Carolina Barbecho:
+Carolina Barbecho: Carolina Barbecho is a Student in Computer Science at California State University East Bay. She has a background in Business Administration, and her skills as a software developer is a key for the the startup DeliveryRobo. Carolina enjoys being a volunteer for a non-profit organization where she can share her knowledge with the community. 
+ 
 
 
-Test1
 
-Carolina Barbecho is a Student in Computer Science at California State University East Bay. She has a background in Business   
-
-
-![image](https://github.com/creyes60/Group-1-/assets/71464433/41aef66f-06f3-4953-a17f-7da1391645d1)
 
 Roy Alkhoury
 
