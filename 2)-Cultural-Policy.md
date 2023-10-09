@@ -19,3 +19,8 @@ Our company is dedicated to advancing the technology in robotic delivery. We hav
 
 
 # Summary 
+DeliveryRobot:
+* Innovates
+* Enrich
+* Connects
+* Does no harm
