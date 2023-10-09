@@ -39,7 +39,8 @@ Carolina Barbecho: Carolina is a Student in Computer Science at California State
 
 Roy Alkhoury
 
-Flora Luo 
+``
+Flora Luo: Flora is a student majoring in Computer Science at California State University, East Bay. Her interests in robotics and love for food converged and materialized into the startup DeliveryRobot. Transposing her experience in logistics management in the service industry into guides for optimization of data, she is dedicated to redefine the courier services.
 
 
 
