@@ -42,7 +42,7 @@ Roy Alkhoury
 
 
 
-![Portrait_02](https://github.com/creyes60/Group-1-/assets/111705382/c5ede26b-beae-4cae-873d-e42a1a4c50a2)
+![Portrait_02](https://github.com/creyes60/Group-1-/assets/111705382/e26088e3-6a98-47f4-ac25-5ff27eaa0e5c)
 
 Flora Luo: Flora is a student majoring in Computer Science at California State University, East Bay. Her interests in robotics and love for food converged and materialized into the startup DeliveryRobot. Transposing her experience in logistics management in the service industry into guides for optimization of data, she is dedicated to redefine the courier services.
 
