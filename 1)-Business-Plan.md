@@ -34,7 +34,8 @@ Carolina Barbecho:
 
 Test1
 
-Carolina Barbecho is a Student in Computer Science at California State University East Bay. 
+Carolina Barbecho is a Student in Computer Science at California State University East Bay. She has a background in Business   
+
 
 ![image](https://github.com/creyes60/Group-1-/assets/71464433/41aef66f-06f3-4953-a17f-7da1391645d1)
 
