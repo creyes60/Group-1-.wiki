@@ -10,9 +10,11 @@ Reliability: only the end recipient will can unlock and retrieve the content of 
 
 # Motivation
 
-Green/eco-friendly: done in an environment that does not contribute to harming those around.
+Environmental Consciousness:
+We place a strong emphasis on environmental consciousness in all aspects of our operations. We minimize our ecological footprint by making deliveries with zero emission electric vehicles. This ensures cleaner air in the communities we serve and the use of renewable energy to power our vehicles. We are committed to reducing waste by employing recyclables material in the production of our machineries. Our dedication to sustainability goes beyond a goal, it is a fundamental part in the development of our business model.
 
-Strengthening local Connections between people to companies: Encourages more frequent exchanges
+Innovation of Technology:
+Our company is dedicated to advancing the technology in robotic delivery. We have gathered a leading team of engineers and researchers solely focused on pushing the boundaries of technology in this domain. Through multitude iteration of testing, mending, and resolving existing challenges, we have created a cutting-edge fleet of delivery robots to reshape how deliveries are made. Our dedication to technological innovation aims to pioneer advancements that will benefit society as a whole.
 
 
 # Summary 
