@@ -27,7 +27,8 @@ It is essential for our company to continuously monitor and adapt to these exter
 
 Christian Reyes: Christian is a student at California State University East Bay currently obtaining his Bachelor's degree in Computer Science. He is recognized for his exceptional skills in software engineering and is the lead software developer for the startup DeliveryRobo. He seeks to help society by creating technology that can serve to make people's lives easier and safer through the use of technology and AI. Christian dedicates himself to motivating new generations to involve themselves in the world of programming and to change the world one program at a time.
 
-![22154372_1347938031983548_8326571009936972770_n](https://github.com/creyes60/Group-1-/assets/71464433/528165fd-587e-4ab6-ac41-2e7ed495b0ea)
+![22154372_1347938031983548_8326571009936972770_n](https://github.com/creyes60/Group-1-/assets/71464433/17f0a6d0-f544-4cbb-a3e8-bed59aa3befd)
+
 
 
 Carolina Barbecho: Carolina Barbecho is a Student in Computer Science at California State University East Bay. She has a background in Business Administration, and her skills as a software developer is a key for the the startup DeliveryRobo. Carolina enjoys being a volunteer for a non-profit organization where she can share her knowledge with the community. 
