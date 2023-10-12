@@ -29,3 +29,6 @@ We will begin creating a prototype by first designing a frame made up of inexpen
 3. Gather opinions on what can be improved upon.
 
 4. Inquire large corporations about implementing the use of the DeliveryRobo along with their delivery services and receive information on just how effective is it in terms of revenue gain and accessibility.
+
+# Priority
+The first experiment to be tested will be the main testing phase which involves the DeliveryRobo taking input from beta testers to measure the accuracy and timeliness of deliveries. 
