@@ -1,13 +1,17 @@
 # Company Name
 
-DeliveryRobot
+RoboDelivery 
 
 
 # Long-Term Vision Statement
-It is to pioneer a future where delivery robots seamlessly integrate into everyday life. Through continuous innovation, we envision shaping the future of delivery, making it smarter, more reliable, and accessible for everyone. 
+
+RoboDelivery is an autonomous, mobile robot designed to transport goods, packages, medicine, or items from one location to another without the need for direct human control. RoboDelivery was created for a team who wants to make an impact in the community. The idea was to work primarly with retail stores, however, we know that this service has a potential that can be beneficial for everyone. Our target is adult people, retailer stores, pharmacies, restaurants, library or Bookstore deliveries. The app is user friendly that everyone would be able to use it from early ages to adult users. 
+
+RoboDelivery envisions a sustainable enterprenur who has made a positive impact on the community and the world. We will continue to innovate and let the DeliveryRobo seamlessly integrate into everyday life.  Through continuous innovation, we envision shaping the future of delivery, making it smarter, more reliable, and accessible for everyone. 
 
 
-# External opportunities that exist
+# External opportunities 
+
 Customization: The offer of customization robot solutions for different companies creates unique business opportunities.  
 
 Partnerships: Collaborating with retailers, pharmacies, and restaurants can open doors to larger markets.
