@@ -6,7 +6,7 @@ We formed an environment where we believe any employee can prosper, regardless o
 3. Law Compliance:
 We shall comply with common laws and keep up with developing ones as the space of AI expands and progresses.
 4. Environment Concerns:
-We will cooperate with the government as well as environmental subsidiaries to minimize any environmental concerns.
+We will cooperate with the government and environmental subsidiaries to minimize any environmental concerns.
 # Board
 
 Test 12545
