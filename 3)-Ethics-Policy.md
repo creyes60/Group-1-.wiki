@@ -1,11 +1,13 @@
 # Core Items
 1. Core values:
-Our core ethical values lie in with upholding integrity, persistence, responsibility, and unity. 
+Our core ethical values lie in with upholding integrity,  responsibility, and unity. 
 2. Anti-discrimination Grounds:
-We formed an environment where we believe any employee can prosper, regardless of differences in background.
-3. Law Compliance:
+We do not tolerate discrimination of any type and have formed an environment where we believe any employee can prosper, regardless of differences in appearance or background. 
+3. Work Reports:
+Reports of matters resulting in a hostile work environment will be dealt with swiftly and accordingly. Great cooperation is the foundation of our company  and such issues will not be taken lightly.
+4. Law Compliance:
 We shall comply with common laws and keep up with developing ones as the space of AI expands and progresses.
-4. Environment Concerns:
+5. Environment Concerns:
 We will cooperate with the government and environmental subsidiaries to minimize any environmental concerns.
 # Board
 
