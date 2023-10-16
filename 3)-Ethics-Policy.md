@@ -1,18 +1,21 @@
 Comments by Carolina Barbecho:
+Great!! you add a core value about IA
 Minimun 500 words and it has around 320 words.....
+Expand bio of members of board. 
 
 
 # Core Items
-1. Core values:
+Core values:
 Our core ethical values lie in with upholding integrity,  responsibility, and unity. 
-2. Anti-discrimination Grounds:
+1. Anti-discrimination Grounds:
 We do not tolerate discrimination of any type and have formed an environment where we believe any employee can prosper, regardless of differences in appearance or background. 
-3. Work Reports:
+2. Work Reports:
 Reports of matters resulting in a hostile work environment will be dealt with swiftly and accordingly. Great cooperation is the foundation of our company  and such issues will not be taken lightly.
-4. Law Compliance:
+3. Law Compliance:
 We shall comply with common laws and keep up with developing ones as the space of AI expands and progresses.
-5. Environment Concerns:
+4. Environment Concerns:
 We will cooperate with the government and environmental subsidiaries to minimize any environmental concerns.
+
 # Board
 
 1. Jeffery Brian Straubel
