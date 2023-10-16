@@ -1,7 +1,3 @@
-Comments by Carolina Barbecho:
-#Great!! you add a core value about IA
-#Minimun 500 words and it has around 320 words.....
-#Expand bio of members of board. 
 
 
 # Core Items
