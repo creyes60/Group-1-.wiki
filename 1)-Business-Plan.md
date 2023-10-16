@@ -49,7 +49,9 @@ Roy Alkhoury: Roy is a sophomore at California State University, East Bay where 
 
 Flora Luo: Flora is a student majoring in Computer Science at California State University, East Bay. Her interests in robotics and love for food converged and materialized into the startup DeliveryRobot. Transposing her experience in logistics management in the service industry into guides for optimization of data, she is dedicated to redefine the courier services.
 
-#Strategy: for the next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you 
+# Strategy
+
+for the next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you 
 
 http://borg.csueastbay.edu/~grewe/CS230/Projects/Proj_Company.html
 
