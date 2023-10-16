@@ -39,11 +39,10 @@ Carolina Barbecho: Carolina is a Student in Computer Science at California State
  
 
 
+![20231012_12190192](https://github.com/creyes60/Group-1-/assets/144721408/837b80c2-b40c-4446-9523-a5b97bd375ad)
 
 
-Roy Alkhoury
-
-
+Roy Alkhoury: Roy is a sophomore at California State University, East Bay where he majors in Computer Science. Roy is known for his excellent methods of communication and intel, as he was a significant contributor to many giant tech projects. Roy's vast experience and his connections with major key players in tech companies made him a perfect fit for the aspiring startup RoboDelivery. 
 
 
 ![Portrait_01](https://github.com/creyes60/Group-1-/assets/111705382/43ef8c49-6262-4605-a389-27baff4d5f8b)
