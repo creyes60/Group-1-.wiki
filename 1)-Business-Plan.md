@@ -57,5 +57,7 @@ http://borg.csueastbay.edu/~grewe/CS230/Projects/Proj_Company.html
 # Slogan 
 
 Faster, stronger, smarter delivery!
+
 Life is easier with DeliveryRobo
+
 The future is now DeliveryRobo is here!
