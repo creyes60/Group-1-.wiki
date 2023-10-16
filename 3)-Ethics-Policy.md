@@ -15,6 +15,7 @@ We will cooperate with the government and environmental subsidiaries to minimize
 
 
 Straubel is a cofounder and was one of the first employees at Tesla, developing it to the giant it is today. He was the Chief Technology Officer for more than a decade up until 2019. He is also the founder and Chief Executive Officer of Redwood Materials Inc., working on reducing the environmental effects of lithium based batteries through using recycling ones. His extensive experience engineering with Tesla as well as reducing environmental effects is why he is such a great fit for the company.
+
 2. Jeffrey Adgate Dean
 
 ![image](https://github.com/creyes60/Group-1-/assets/144721408/85b1f1a1-2734-4fc1-bb96-325622e6b0d1)
