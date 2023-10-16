@@ -1,3 +1,7 @@
+Comments by Carolina Barbecho:
+Minimun 500 words and it has around 320 words.....
+
+
 # Core Items
 1. Core values:
 Our core ethical values lie in with upholding integrity,  responsibility, and unity. 
