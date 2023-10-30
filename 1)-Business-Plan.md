@@ -51,9 +51,10 @@ Flora Luo: Flora is a student majoring in Computer Science at California State U
 
 # Strategy
 
-for the next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you 
-
-http://borg.csueastbay.edu/~grewe/CS230/Projects/Proj_Company.html
+Objective 1: Make Company go viral.
+Position the brand in America as a leading delivery robot with affordable prices and user friendliness with 20000 new users in social media platforms (like Facebook, Twitter, Instagram, and LinkedIn).
+Increase organic search traffic to our website by 20%.
+Utilize 100% social media metrics to understand the market taking advantage of this resource. 
 
 
 # Slogan 
