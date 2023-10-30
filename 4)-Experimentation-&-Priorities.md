@@ -47,19 +47,19 @@ a) To position the brand in America as a leading delivery robot with affordable 
 
 b) Acquire 20,000 new users on social media platforms (Facebook, Twitter, Instagram, and LinkedIn)
 
-*Develop and implement a targeted social media marketing strategy to attract new followers and users
+* Develop and implement a targeted social media marketing strategy to attract new followers and users
 
-*Launch social media ad campaigns specifically designed to increase the brand's presence and following
+* Launch social media ad campaigns specifically designed to increase the brand's presence and following
 
-*Create engaging content that resonates with the target audience to increase the number of organic followers
+* Create engaging content that resonates with the target audience to increase the number of organic followers
 
 c) Increase organic search traffic to our website by 20%
 
-*Invest in search engine optimization (SEO) efforts, including keyword research and on-page optimization, to improve organic search visibility
+* Invest in search engine optimization (SEO) efforts, including keyword research and on-page optimization, to improve organic search visibility
 
-*Produce high-quality and relevant content to attract organic traffic through blogs, articles, and resource 
+* Produce high-quality and relevant content to attract organic traffic through blogs, articles, and resource 
 
-*Collaborate with industry websites and influencers to build backlinks to your website, enhancing organic search rankings
+* Collaborate with industry websites and influencers to build backlinks to your website, enhancing organic search rankings
 
 d) Utilize 100% social media metrics to understand the market and take advantage of this resource
 
