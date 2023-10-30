@@ -1,13 +1,13 @@
-## Company Objective
+## Company Objective 1:
 
 Strive to create an innovative product that exceeds current industry standards.
 
-## Prototype
+# Prototype
 
 We will begin creating a prototype by first designing a frame made up of inexpensive plastic and an aluminum frame. Once the shape of the product is approved we will begin designing the software behind the DeliveryRobo. The software will be a test driver that will take limited input of code to have functional software to run for testing purposes only. From there, the software will be built upon as the product goes through its testing phases. The software will contain AI (Machine Learning) capabilities to further ease the use of the DeliveryRobo. Once the testing phase is complete, the focus will shift to perfecting the physical design of the product by replacing the frame with durable materials that will be able to withstand certain weather conditions and keep the onboard computer safe. 
 
 
-## Measurables
+# Measurables
 * Test product in low-population areas first: Receive feedback from beta testers.
 
 * Log the time it takes for DeliveryRobo to deliver food or other items.
@@ -20,7 +20,7 @@ We will begin creating a prototype by first designing a frame made up of inexpen
 
 * Functionality during harsh weather conditions.
 
-## Experiments
+# Experiments
 
 1. Create a survey and allow individuals to give their opinion on the idea of a delivery robot.
 
@@ -30,5 +30,13 @@ We will begin creating a prototype by first designing a frame made up of inexpen
 
 4. Inquire large corporations about implementing the use of the DeliveryRobo along with their delivery services and receive information on just how effective is it in terms of revenue gain and accessibility.
 
-## Priority
+# Priority
 The first experiment to be tested will be the main testing phase which involves the DeliveryRobo taking input from beta testers to measure the accuracy and timeliness of deliveries. 
+
+## Company Objective 2:
+
+
+## Company Objective 3:
+
+
+## Company Objective 4:
