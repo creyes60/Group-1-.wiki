@@ -51,7 +51,7 @@ Flora Luo: Flora is a student majoring in Computer Science at California State U
 
 # Strategy
 
-## Objective 1: 
+### Objective 1: 
 Product Development and Market Expansion 
 
 KRs:
