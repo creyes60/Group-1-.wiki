@@ -52,6 +52,7 @@ Flora Luo: Flora is a student majoring in Computer Science at California State U
 # Strategy
 
 Objective 1: Product Development and Market Expansion 
+
 KRs:
  Launch a minimum viable product within 12 months 
  Enhance product design and user experience capabilities 
@@ -68,12 +69,14 @@ KRs:
 
 
 Objective 3:
+
 KRs:
 
 
 
 
 Objective 4: Ensure customer support is a high-performance team
+
 KRs:
 Key result 1: Maintain a weekly support group ESI/Pulse score of 8 or greater
 Key result 2: Promote 2 customer support reps to managers to customer success managers
