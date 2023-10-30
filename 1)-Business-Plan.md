@@ -52,8 +52,9 @@ Flora Luo: Flora is a student majoring in Computer Science at California State U
 # Strategy
 
 Objective 1: Product Development and Market Expansion 
+
 KRs:
- Launch a minimum viable product within 12 months. 
+ Launch a minimum viable product within 12 months 
  Secure 4 strong customers to participate in beta testing
 
 
