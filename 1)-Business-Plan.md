@@ -51,20 +51,25 @@ Flora Luo: Flora is a student majoring in Computer Science at California State U
 
 # Strategy
 
-Objective 1: Make Company go viral.
-KRs: 
-Position the brand in America as a leading delivery robot with affordable prices and user friendliness with 20000 new users in social media platforms (like Facebook, Twitter, Instagram, and LinkedIn).
-Increase organic search traffic to our website by 20%.
-Utilize 100% social media metrics to understand the market taking advantage of this resource. 
-
-
-
-Objective 2:
+Objective 1: Product Development and Market Expansion 
 KRs:
+ Launch a minimum viable product within 12 months. 
+ Secure 4 strong customers to participate in beta testing
+
+
+Objective 2: Make Company go viral.
+KRs: 
+ Position the brand in America as a leading delivery robot with affordable prices and user friendliness with 20000 new 
+ users in social media platforms (like Facebook, Twitter, Instagram, and LinkedIn).
+ Increase organic search traffic to our website by 20%.
+ Utilize 100% social media metrics to understand the market taking advantage of this resource. 
+
 
 
 Objective 3:
 KRs:
+
+
 
 
 Objective 4: Ensure customer support is a high-performance team
