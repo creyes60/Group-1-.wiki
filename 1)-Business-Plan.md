@@ -64,7 +64,7 @@ KRs:
  
 
 
-## Objective 2: 
+### Objective 2: 
 Make Company go viral.
 
 KRs: 
@@ -79,7 +79,7 @@ KRs:
 
 
 
-## Objective 3:
+### Objective 3:
 
 KRs:
 
@@ -87,7 +87,7 @@ KRs:
 
 
 
-## Objective 4: 
+### Objective 4: 
 Ensure customer support is a high-performance team
 
 KRs:
