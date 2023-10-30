@@ -1,4 +1,4 @@
-## Company Objective 1:
+#  Company Objective 1:
 
 Strive to create an innovative product that exceeds current industry standards.
 
