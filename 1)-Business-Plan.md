@@ -62,6 +62,7 @@ KRs:
  Secure 4 strong customers to participate in beta testing
  
 
+
 Objective 2: Make Company go viral.
 
 KRs: 
@@ -75,9 +76,11 @@ KRs:
 
 
 
+
 Objective 3:
 
 KRs:
+
 
 
 
