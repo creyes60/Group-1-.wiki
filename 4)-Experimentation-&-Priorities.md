@@ -36,9 +36,13 @@ The first experiment to be tested will be the main testing phase which involves 
 # Company Objective 2:
 Make the Company Go Viral
 ###Experimentation 
+
 To position the brand in America as a leading delivery robot with affordable prices and user-friendliness we will:
+
 Conduct a comprehensive branding and market positioning campaign focusing on affordable pricing and user-friendliness within the first 6 months.
+
 Monitor brand mentions and sentiment across social media platforms, aiming for a 30% increase in positive mentions related to affordability and user-friendliness by the end of the year.
+
 Collaborate with key influencers or industry leaders to promote the brand's affordable and user-friendly features.
 
 
