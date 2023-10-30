@@ -37,17 +37,37 @@ The first experiment to be tested will be the main testing phase which involves 
 Make the Company Go Viral
 ###Experimentation 
 
-To position the brand in America as a leading delivery robot with affordable prices and user-friendliness we will:
+a) To position the brand in America as a leading delivery robot with affordable prices and user-friendliness we will:
 
-Conduct a comprehensive branding and market positioning campaign focusing on affordable pricing and user-friendliness within the first 6 months.
+* Conduct a comprehensive branding and market positioning campaign focusing on affordable pricing and user-friendliness within the first 6 months.
 
-Monitor brand mentions and sentiment across social media platforms, aiming for a 30% increase in positive mentions related to affordability and user-friendliness by the end of the year.
+* Monitor brand mentions and sentiment across social media platforms, aiming for a 30% increase in positive mentions related to affordability and user-friendliness by the end of the year.
 
-Collaborate with key influencers or industry leaders to promote the brand's affordable and user-friendly features.
+* Collaborate with key influencers or industry leaders to promote the brand's affordable and user-friendly features.
 
+b) Acquire 20,000 new users on social media platforms (Facebook, Twitter, Instagram, and LinkedIn)
 
+*Develop and implement a targeted social media marketing strategy to attract new followers and users
 
+*Launch social media ad campaigns specifically designed to increase the brand's presence and following
 
+*Create engaging content that resonates with the target audience to increase the number of organic followers
+
+c) Increase organic search traffic to our website by 20%
+
+*Invest in search engine optimization (SEO) efforts, including keyword research and on-page optimization, to improve organic search visibility
+
+*Produce high-quality and relevant content to attract organic traffic through blogs, articles, and resource 
+
+*Collaborate with industry websites and influencers to build backlinks to your website, enhancing organic search rankings
+
+d) Utilize 100% social media metrics to understand the market and take advantage of this resource
+
+* Establish a comprehensive social media analytics system to track key metrics, engagement, and audience insights
+
+* Regularly analyze social media data to make data-driven decisions for content and marketing strategies
+
+* Implement A/B testing and adjust social media campaigns based on the insights gained from social media metrics
 
 
 # Company Objective 3:
