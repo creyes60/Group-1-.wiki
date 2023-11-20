@@ -71,6 +71,8 @@ d) Utilize 100% social media metrics to understand the market and take advantage
 
 
 # Company Objective 3:
+Achieve Financial Sustainability Through Operational Excellence, Investor Engagement, and Customer Retention
+Experimentation
 
 
 # Company Objective 4:
