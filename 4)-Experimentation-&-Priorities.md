@@ -76,7 +76,7 @@ Experimentation
 
 
 # Company Objective 4:
-Ensure customer support is a high-performance team who are effective in resolving customer questions and issues. ###Experiment
+Ensure customer support is a high-performance team, which is effective in resolving customer questions and issues. ###Experiment
 
 a)  Maintain a weekly support group Employee Satisfaction Index (ESI)/Pulse score of 8 or greater
 * Conduct a Pulse survey every quarter with a goal to create an environment for motivated employees who are driven to provide great customer service.
