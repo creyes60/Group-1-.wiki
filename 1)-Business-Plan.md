@@ -51,7 +51,7 @@ Flora Luo: Flora is a student majoring in Computer Science at California State U
 
 # Strategy
 
-### Objective 1: 
+### Objective 1
 Product Development and Market Expansion 
 
 KRs:
@@ -64,7 +64,7 @@ KRs:
  
 
 
-### Objective 2: 
+### Objective 2
 Make Company go viral.
 
 KRs: 
@@ -79,7 +79,7 @@ KRs:
 
 
 
-### Objective 3:
+### Objective 3
 Achieve financial sustainability 
 
 KRs:
@@ -91,8 +91,8 @@ Secure supplementary funding by appealing to investors
 Retain cash flow by holding on to a substantial chunk of our new customers.
 
 
-### Objective 4: 
-Ensure customer support is a high-performance team
+### Objective 4
+Ensure customer support is a high-performance team, which is effective in resolving customer questions and issues
 
 KRs:
 
