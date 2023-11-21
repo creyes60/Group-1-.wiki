@@ -76,3 +76,26 @@ Experimentation
 
 
 # Company Objective 4:
+Ensure customer support is a high-performance team who are effective in resolving customer questions and issues. ###Experiment
+
+a)  Maintain a weekly support group Employee Satisfaction Index (ESI)/Pulse score of 8 or greater
+* Conduct a Pulse survey every quarter with a goal to create an environment for motivated employees who are driven to provide great customer service.
+* Adjust work culture, employee work goals, and related areas to increase ESI.
+* Analyze customer feedbacks to assess perception of and issues with the company and its services and products.
+
+b) Promote 2 customer support reps to managers to customer success managers
+* Develop expectations and responsibilities of customer success managers.
+* Conduct annual evaluation of employee performance. Based on the past two annual evaluations, promote 2 high performing customer support reps to customer success managers.
+* Onboard the new managers to their roles and responsibilities.
+* Set evaluations in the first six months to ensure the new managers are meeting  the responsibilities of the position. The managers are expected to support customer support representatives such that they maintain or improve the overall customer feedback.
+
+c) Recruit and hire 3 amazing new customer support reps
+* Update hiring documentations
+    * Review existing hiring guidelines for customer support representatives with HR.
+    * Review and update job description to the position based on existing needs. Determine basic skills and great-to-have skills.
+* Initiate a recruitment process by internal staff or by outsourcing to a recruitment platform.
+    * Applicants must meet above 85% of basic skills or 70% of basic skill with some great-to-have skills to be considered for hire.
+* Four month Probation
+    * Three new hires are to be on-boarded and orientated by the first month
+    * First evaluation at the second month - primarily purpose is to provide constructive feedback or further training as needed to the new hires. Customer feedback will be collected and weighted highly in the evaluation.
+    * Second evaluation would determine they would continue in the company. They are expected to perform at 90% or above compared to existing employees in the same position.
