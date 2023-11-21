@@ -79,7 +79,7 @@ Experimentation
 Ensure customer support is a high-performance team, which is effective in resolving customer questions and issues. ###Experiment
 
 a)  Maintain a weekly support group Employee Satisfaction Index (ESI)/Pulse score of 8 or greater
-* Conduct a Pulse survey every quarter with a goal to create an environment for motivated employees who are driven to provide great customer service.
+* Conduct a Pulse survey every quarter with a goal to create an environment for motivated employees who are driven to provide great customer service. The average to the quarterly should be 80% for at least 90% of the employees.
 * Adjust work culture, employee work goals, and related areas to increase ESI.
 * Analyze customer feedbacks to assess perception of and issues with the company and its services and products.
 
@@ -87,7 +87,7 @@ b) Promote 2 customer support reps to managers to customer success managers
 * Develop expectations and responsibilities of customer success managers.
 * Conduct annual evaluation of employee performance. Based on the past two annual evaluations, promote 2 high performing customer support reps to customer success managers.
 * Onboard the new managers to their roles and responsibilities.
-* Set evaluations in the first six months to ensure the new managers are meeting  the responsibilities of the position. The managers are expected to support customer support representatives such that they maintain or improve the overall customer feedback.
+* Set evaluations in the first six months to ensure the new managers are meeting  the responsibilities of the position. The managers are expected to support customer support representatives such that they maintain or improve the overall customer feedback by 10%.
 
 c) Recruit and hire 3 amazing new customer support reps
 * Update hiring documentations
