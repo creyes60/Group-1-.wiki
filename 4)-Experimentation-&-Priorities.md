@@ -75,16 +75,22 @@ Achieve Financial Sustainability Through Operational Excellence, Investor Engage
 ###Experimentation
 
 a) Improve product and company efficiency over the next year as we begin to accumulate large amounts of customer data pool
+
 * Split up customers based on location, background, and other characteristics to satisfy specific user needs.
 * Reliable data analysis to better analyze what influences customer decisions.
 * Gather customer feedback to gauge what potential changes could be made as well as figure out why they chose our company.
+> 
 
 b) Secure supplementary funding by appealing to investors
+
 * Show revenue growth, explosive increase in customers, and projected graph trajectory.
 * Lessen fears of investors by displaying our extensive preparation for the future and risk assessment via our sturdy business model.
 * Showcase leadership and communication excellence in how we handled initial obstacles through startup capital.
 
+> 
+
 c) Retain cash flow by holding on to a substantial chunk of our new customers
+
 * Exhibit how we listen to customer feedback by building long-lasting relationships in order to foster a strong brand.
 * Slowly build a reputation of being customer-first, reliable, and friendly in order to retain/attract customers.
 * Offer bonuses to our most supportive and loyal customers to encourage repeat purchases and include the option of free shipping past a reasonable threshold.
