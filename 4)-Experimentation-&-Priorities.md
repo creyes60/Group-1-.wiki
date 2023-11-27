@@ -77,7 +77,7 @@ Achieve Financial Sustainability Through Operational Excellence, Investor Engage
 a) Improve product and company efficiency over the next year as we begin to accumulate large amounts of customer data pool
 
 * Split up customers based on location, background, and other characteristics to satisfy specific user needs.
-* Reliable data analysis to better analyze what influences customer decisions.
+* Implement reliable data analysis to better analyze what influences customer decisions.
 * Gather customer feedback to gauge what potential changes could be made as well as figure out why they chose our company.
 > 
 
