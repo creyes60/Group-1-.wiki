@@ -84,9 +84,9 @@ Achieve financial sustainability
 
 KRs:
 
-Improve product and company efficiency over the next year as we begin to accumulate large amounts of customer data pool
+Improve product and company efficiency over the next year as we begin to accumulate large amounts of customer data pool.
 
-Secure supplementary funding by appealing to investors
+Secure supplementary funding by appealing to investors.
 
 Retain cash flow by holding on to a substantial chunk of our new customers.
 
