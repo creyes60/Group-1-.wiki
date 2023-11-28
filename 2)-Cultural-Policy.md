@@ -16,6 +16,6 @@ Our robotic delivery service isn't just about delivering packages swiftly, it is
 We place a strong emphasis on environmental consciousness in all aspects of our operations. Carbon emissions in the last century contributed to warmer climates, thus giving rise to a more challenging place to live and environment to grow food in. To minimize our ecological footprint, we make deliveries with zero emission electric vehicles. This ensures cleaner air in the communities we serve and the use of renewable energy to power our vehicles. Our dedication to sustainability goes beyond a goal, it is a fundamental part in the development of our business model.
 
 
-# Summary of DeliveryRobot’s Culture
+# Summary of RoboDelivery’s Culture
 
 Innovates, enrich, and connects 
