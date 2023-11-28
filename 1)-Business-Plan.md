@@ -29,13 +29,13 @@ It is essential for our company to continuously monitor and adapt to these exter
 ![IMG_9335 (1)](https://github.com/creyes60/Group-1-/assets/142647746/542197e4-ab31-4c97-94ab-3e5056d2fc5a)
 
 
-Christian Reyes: Christian is a student at California State University East Bay currently obtaining his Bachelor's degree in Computer Science. He is recognized for his exceptional skills in software engineering and is the lead software developer for the startup DeliveryRobo. He seeks to help society by creating technology that can serve to make people's lives easier and safer through the use of technology and AI. Christian dedicates himself to motivating new generations to involve themselves in the world of programming and to change the world one program at a time.
+Christian Reyes: Christian is a student at California State University East Bay currently obtaining his Bachelor's degree in Computer Science. He is recognized for his exceptional skills in software engineering and is the lead software developer for the startup RoboDelivery. He seeks to help society by creating technology that can serve to make people's lives easier and safer through the use of technology and AI. Christian dedicates himself to motivating new generations to involve themselves in the world of programming and to change the world one program at a time.
 
 ![22154372_1347938031983548_8326571009936972770_n](https://github.com/creyes60/Group-1-/assets/71464433/17f0a6d0-f544-4cbb-a3e8-bed59aa3befd)
 
 
 
-Carolina Barbecho: Carolina is a Student in Computer Science at California State University East Bay. She has a background in Business Administration, and her skills as a software developer is a key for the the startup DeliveryRobo. Carolina enjoys being a volunteer for a non-profit organization where she can share her knowledge with the community. 
+Carolina Barbecho: Carolina is a Student in Computer Science at California State University East Bay. She has a background in Business Administration, and her skills as a software developer is a key for the the startup RoboDelivery. Carolina enjoys being a volunteer for a non-profit organization where she can share her knowledge with the community. 
  
 
 
@@ -47,7 +47,7 @@ Roy Alkhoury: Roy is a sophomore at California State University, East Bay where 
 
 ![Portrait_01](https://github.com/creyes60/Group-1-/assets/111705382/43ef8c49-6262-4605-a389-27baff4d5f8b)
 
-Flora Luo: Flora is a student majoring in Computer Science at California State University, East Bay. Her interests in robotics and love for food converged and materialized into the startup DeliveryRobot. Transposing her experience in logistics management in the service industry into guides for optimization of data, she is dedicated to redefine the courier services.
+Flora Luo: Flora is a student majoring in Computer Science at California State University, East Bay. Her interests in robotics and love for food converged and materialized into the startup RoboDelivery. Transposing her experience in logistics management in the service industry into guides for optimization of data, she is dedicated to redefine the courier services.
 
 # Strategy
 
@@ -110,6 +110,6 @@ Key result 3: Recruit and hire 3 amazing new customer support reps
 
 Faster, stronger, smarter delivery!
 
-Life is easier with DeliveryRobo
+Life is easier with RoboDelivery
 
-The future is now DeliveryRobo is here!
+The future is now RoboDelivery is here!
