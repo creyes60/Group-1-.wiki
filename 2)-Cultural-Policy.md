@@ -18,4 +18,4 @@ We place a strong emphasis on environmental consciousness in all aspects of our 
 
 # Summary of RoboDelivery’s Culture
 
-Innovates, enrich, and connects 
+Innovates, enriches, and connects 
