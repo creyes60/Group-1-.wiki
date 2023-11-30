@@ -112,4 +112,4 @@ Faster, stronger, smarter delivery!
 
 Life is easier with RoboDelivery
 
-The future is now RoboDelivery is here!
+The future is now, RoboDelivery is here!
